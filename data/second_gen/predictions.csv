@@ -1053,9 +1053,12 @@
 1051,42731364.0,Systematic review or meta-analysis,1.0,Systematic review or meta-analysis,Oncology,0.1,"Oncology, Geriatric",Ambulatory,0.1,Other
 1052,42752014.0,Study,1.0,Study,Cardiology,0.1,Cardiology,Inpatient,0.1,Inpatient
 1053,42741168.0,Study,1.0,Study,Other,0.1,Other,Ambulatory,0.1,Ambulatory
-1054,42784225,Systematic review or meta-analysis,1,Systematic review or meta-analysis,Other,0.1,Other,Community,0.1,"Ambulatory, Community"
-1055,42779174,Study,1,Study,Cardiology,0.1,Cardiology,Ambulatory,0.1,Ambulatory
-1056,42792026,Study,1,Study,Infectious diseases,0.1,Infectious diseases,Inpatient,0.1,Inpatient
-1057,42797643,Study,1,Study,Infectious diseases,0.1,Infectious diseases,Community,0.1,Community
-1058,42764851,Systematic review or meta-analysis,1,Systematic review or meta-analysis,Emergency medicine,0.1,"Infectious diseases, Emergency medicine",Inpatient,0.1,Inpatient
-1059,42787944,Study,1,Study,Geriatric,0.1,Other,Community,0.1,Ambulatory
+1054,42784225.0,Systematic review or meta-analysis,1.0,Systematic review or meta-analysis,Other,0.1,Other,Community,0.1,"Ambulatory, Community"
+1055,42779174.0,Study,1.0,Study,Cardiology,0.1,Cardiology,Ambulatory,0.1,Ambulatory
+1056,42792026.0,Study,1.0,Study,Infectious diseases,0.1,Infectious diseases,Inpatient,0.1,Inpatient
+1057,42797643.0,Study,1.0,Study,Infectious diseases,0.1,Infectious diseases,Community,0.1,Community
+1058,42764851.0,Systematic review or meta-analysis,1.0,Systematic review or meta-analysis,Emergency medicine,0.1,"Infectious diseases, Emergency medicine",Inpatient,0.1,Inpatient
+1059,42787944.0,Study,1.0,Study,Geriatric,0.1,Other,Community,0.1,Ambulatory
+1060,42800972,Study,1,Study,Infectious diseases,0.1,Infectious diseases,Inpatient,0.1,Inpatient
+1061,42810430,Study,1,Study,Critical care,0.1,Critical care,Inpatient,0.1,Inpatient
+1062,42807728,Study,1,Study,Oncology,0.1,Oncology,Inpatient,0.1,Ambulatory
