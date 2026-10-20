@@ -1059,6 +1059,11 @@
 1057,42797643.0,Study,1.0,Study,Infectious diseases,0.1,Infectious diseases,Community,0.1,Community
 1058,42764851.0,Systematic review or meta-analysis,1.0,Systematic review or meta-analysis,Emergency medicine,0.1,"Infectious diseases, Emergency medicine",Inpatient,0.1,Inpatient
 1059,42787944.0,Study,1.0,Study,Geriatric,0.1,Other,Community,0.1,Ambulatory
-1060,42800972,Study,1,Study,Infectious diseases,0.1,Infectious diseases,Inpatient,0.1,Inpatient
-1061,42810430,Study,1,Study,Critical care,0.1,Critical care,Inpatient,0.1,Inpatient
-1062,42807728,Study,1,Study,Oncology,0.1,Oncology,Inpatient,0.1,Ambulatory
+1060,42800972.0,Study,1.0,Study,Infectious diseases,0.1,Infectious diseases,Inpatient,0.1,Inpatient
+1061,42810430.0,Study,1.0,Study,Critical care,0.1,Critical care,Inpatient,0.1,Inpatient
+1062,42807728.0,Study,1.0,Study,Oncology,0.1,Oncology,Inpatient,0.1,Ambulatory
+1063,42878635,Study,1,Study,Infectious diseases,0.1,Other,Ambulatory,0.1,Ambulatory
+1064,42837056,Study,1,Study,Geriatric,0.1,Geriatric,Inpatient,0.1,Inpatient
+1065,42835542,Study,1,Study,Other,0.1,Other,Ambulatory,0.1,Ambulatory
+1066,42875616,Study,1,Study,Other,0.1,Other,Ambulatory,0.1,Community
+1067,42861587,Study,1,Study,Anticoagulation,0.1,Anticoagulation,Ambulatory,0.1,Ambulatory
