@@ -1070,13 +1070,15 @@
 1068,42892856.0,Study,1.0,Study,Other,0.1,Diabetes,Inpatient,0.1,Ambulatory
 1069,42914550.0,Study,1.0,Study,Emergency medicine,0.1,"Cardiology, Emergency medicine",Inpatient,0.1,Ambulatory
 1070,42894562.0,Study,1.0,Study,Other,0.1,Other,Inpatient,0.1,Inpatient
-1071,42935932,Study,1,Study,Other,0.1,Diabetes,Inpatient,0.1,Inpatient
-1072,42957512,Study,1,Study,Other,0.1,Diabetes,Inpatient,0.1,Ambulatory
-1073,42930373,Systematic review or meta-analysis,1,Systematic review or meta-analysis,Geriatric,0.1,Other,Inpatient,0.1,Ambulatory
-1074,42938765,Study,1,Study,Infectious diseases,0.1,"Infectious diseases, Oncology",Inpatient,0.1,Inpatient
-1075,42945461,Study,1,Study,Other,0.1,Other,Inpatient,0.1,Ambulatory
-1076,42946949,Systematic review or meta-analysis,1,Systematic review or meta-analysis,Other,0.1,Infectious diseases,Inpatient,0.1,Inpatient
-1077,42950337,Study,1,Study,Emergency medicine,0.1,"Emergency medicine, Infectious diseases",Inpatient,0.1,Community
-1078,42960633,Study,1,Study,Oncology,0.1,Oncology,Ambulatory,0.1,Ambulatory
-1079,42955207,Systematic review or meta-analysis,1,Systematic review or meta-analysis,Other,0.1,Other,Inpatient,0.1,Other
-1080,42934767,Study,1,Study,Other,0.1,Other,Inpatient,0.1,Inpatient
+1071,42935932.0,Study,1.0,Study,Other,0.1,Diabetes,Inpatient,0.1,Inpatient
+1072,42957512.0,Study,1.0,Study,Other,0.1,Diabetes,Inpatient,0.1,Ambulatory
+1073,42930373.0,Systematic review or meta-analysis,1.0,Systematic review or meta-analysis,Geriatric,0.1,Other,Inpatient,0.1,Ambulatory
+1074,42938765.0,Study,1.0,Study,Infectious diseases,0.1,"Infectious diseases, Oncology",Inpatient,0.1,Inpatient
+1075,42945461.0,Study,1.0,Study,Other,0.1,Other,Inpatient,0.1,Ambulatory
+1076,42946949.0,Systematic review or meta-analysis,1.0,Systematic review or meta-analysis,Other,0.1,Infectious diseases,Inpatient,0.1,Inpatient
+1077,42950337.0,Study,1.0,Study,Emergency medicine,0.1,"Emergency medicine, Infectious diseases",Inpatient,0.1,Community
+1078,42960633.0,Study,1.0,Study,Oncology,0.1,Oncology,Ambulatory,0.1,Ambulatory
+1079,42955207.0,Systematic review or meta-analysis,1.0,Systematic review or meta-analysis,Other,0.1,Other,Inpatient,0.1,Other
+1080,42934767.0,Study,1.0,Study,Other,0.1,Other,Inpatient,0.1,Inpatient
+1081,42972598,Study,1,Study,Cardiology,0.1,Cardiology,Inpatient,0.1,Inpatient
+1082,42977659,Study,1,Study,Emergency medicine,0.1,Emergency medicine,Inpatient,0.1,Inpatient
