@@ -1080,5 +1080,13 @@
 1078,42960633.0,Study,1.0,Study,Oncology,0.1,Oncology,Ambulatory,0.1,Ambulatory
 1079,42955207.0,Systematic review or meta-analysis,1.0,Systematic review or meta-analysis,Other,0.1,Other,Inpatient,0.1,Other
 1080,42934767.0,Study,1.0,Study,Other,0.1,Other,Inpatient,0.1,Inpatient
-1081,42972598,Study,1,Study,Cardiology,0.1,Cardiology,Inpatient,0.1,Inpatient
-1082,42977659,Study,1,Study,Emergency medicine,0.1,Emergency medicine,Inpatient,0.1,Inpatient
+1081,42972598.0,Study,1.0,Study,Cardiology,0.1,Cardiology,Inpatient,0.1,Inpatient
+1082,42977659.0,Study,1.0,Study,Emergency medicine,0.1,Emergency medicine,Inpatient,0.1,Inpatient
+1083,43030875.0,Study,1.0,Study,Cardiology,0.1,Other,Inpatient,0.1,Inpatient
+1084,43002710.0,Study,1.0,Study,Other,0.1,Diabetes,Ambulatory,0.1,Ambulatory
+1085,43002427.0,Study,1.0,Study,Geriatric,0.1,Geriatric,Inpatient,0.1,Inpatient
+1086,43000161.0,Study,1.0,Study,Maternal / pediatric / neonatal,0.1,"Maternal / pediatric / neonatal, Critical care",Inpatient,0.1,Inpatient
+1087,43020994.0,Study,1.0,Study,Oncology,0.1,"Infectious diseases, Oncology",Inpatient,0.1,Inpatient
+1088,43032387,Study,1,Study,Infectious diseases,0.1,Infectious diseases,Inpatient,0.1,Inpatient
+1089,43042056,Systematic review or meta-analysis,1,Systematic review or meta-analysis,Other,0.1,Infectious diseases,Inpatient,0.1,Other
+1090,43032126,Systematic review or meta-analysis,1,Systematic review or meta-analysis,Other,0.1,"Maternal / pediatric / neonatal, Pneumology",Community,0.1,Other
