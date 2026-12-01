@@ -1087,6 +1087,7 @@
 1085,43002427.0,Study,1.0,Study,Geriatric,0.1,Geriatric,Inpatient,0.1,Inpatient
 1086,43000161.0,Study,1.0,Study,Maternal / pediatric / neonatal,0.1,"Maternal / pediatric / neonatal, Critical care",Inpatient,0.1,Inpatient
 1087,43020994.0,Study,1.0,Study,Oncology,0.1,"Infectious diseases, Oncology",Inpatient,0.1,Inpatient
-1088,43032387,Study,1,Study,Infectious diseases,0.1,Infectious diseases,Inpatient,0.1,Inpatient
-1089,43042056,Systematic review or meta-analysis,1,Systematic review or meta-analysis,Other,0.1,Infectious diseases,Inpatient,0.1,Other
-1090,43032126,Systematic review or meta-analysis,1,Systematic review or meta-analysis,Other,0.1,"Maternal / pediatric / neonatal, Pneumology",Community,0.1,Other
+1088,43032387.0,Study,1.0,Study,Infectious diseases,0.1,Infectious diseases,Inpatient,0.1,Inpatient
+1089,43042056.0,Systematic review or meta-analysis,1.0,Systematic review or meta-analysis,Other,0.1,Infectious diseases,Inpatient,0.1,Other
+1090,43032126.0,Systematic review or meta-analysis,1.0,Systematic review or meta-analysis,Other,0.1,"Maternal / pediatric / neonatal, Pneumology",Community,0.1,Other
+1091,43069179,Study,1,Study,Oncology,0.1,Oncology,Inpatient,0.1,Ambulatory
